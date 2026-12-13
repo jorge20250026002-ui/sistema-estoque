@@ -1,0 +1,22 @@
+# Arquivos gerados pelo Maven
+target/
+
+# Banco de dados H2 (gerado ao rodar o projeto)
+data/
+*.mv.db
+*.trace.db
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
